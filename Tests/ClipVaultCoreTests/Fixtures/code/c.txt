@@ -1,0 +1,9 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(void) {
+    char *buf = malloc(16);
+    printf("%s\n", buf);
+    free(buf);
+    return 0;
+}

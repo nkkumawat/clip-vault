@@ -1,0 +1,12 @@
+import java.util.List;
+
+public class Main {
+    private final String name;
+
+    public static void main(String[] args) {
+        System.out.println("Hello");
+    }
+
+    @Override
+    public String toString() { return name; }
+}

@@ -1,0 +1,10 @@
+interface User {
+  id: number;
+  name: string;
+}
+
+export function greet(user: User): string {
+  const message: string = `Hello ${user.name}`;
+  return message;
+}
+type ID = string | number;

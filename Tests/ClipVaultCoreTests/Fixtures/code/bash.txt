@@ -1,0 +1,6 @@
+#!/bin/bash
+set -euo pipefail
+for f in *.txt; do
+  cat "$f" | grep -v foo > /dev/null 2>&1
+done
+export PATH="$HOME/bin:$PATH"

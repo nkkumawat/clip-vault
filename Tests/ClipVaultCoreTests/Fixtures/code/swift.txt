@@ -1,0 +1,12 @@
+import Foundation
+
+// A user of the app
+struct User: Codable {
+    var name: String
+    let age: Int = 42
+
+    func greet() -> String {
+        guard let first = name.first else { return "" }
+        return "Hello \(first)"
+    }
+}

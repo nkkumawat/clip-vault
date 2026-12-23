@@ -1,0 +1,10 @@
+const express = require('express');
+const app = express();
+
+function handler(req, res) {
+  console.log('request', req.url);
+  if (req.url === '/') {
+    res.send('ok');
+  }
+}
+module.exports = handler;
